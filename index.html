@@ -123,7 +123,6 @@ input:focus,select:focus,textarea:focus{border-color:var(--red)}
 .bF-lbl{font-size:11px;letter-spacing:3px;color:rgba(255,255,255,.45)}
 .bF-nome{font-size:22px;letter-spacing:1.5px}
 .bF-body{padding:22px 22px;text-align:center;background:linear-gradient(180deg,#0D0D0D,#180407)}
-.bF-emoji{font-size:36px;margin-bottom:6px;font-family:Arial,sans-serif}
 .bF-tit{font-size:32px;letter-spacing:2px;color:#fff;margin-bottom:2px}
 .bF-datas{font-size:18px;color:var(--red);letter-spacing:.5px;font-family:Arial,sans-serif;font-weight:700;margin:10px 0}
 .bF-div{width:50px;height:2px;background:var(--red);margin:14px auto}
@@ -173,6 +172,125 @@ input:focus,select:focus,textarea:focus{border-color:var(--red)}
 .bI-ci{font-size:10px;color:rgba(255,255,255,.75);font-family:Arial,sans-serif;line-height:1.6}
 .bI-tgs{background:#1C1C1C;padding:9px 20px;display:flex;justify-content:space-between}
 .bI-tg{font-size:7px;letter-spacing:1.5px;color:rgba(255,255,255,.25)}
+
+/* ── Seletor de cores (portado da versão pessoal) ── */
+.color-row{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:4px}
+.color-swatch{width:28px;height:28px;border-radius:50%;border:2px solid transparent;cursor:pointer;transition:border-color .15s;flex-shrink:0}
+.color-swatch.on{border-color:#fff}
+.color-custom{width:32px;height:28px;border-radius:6px;border:1px solid var(--bd);cursor:pointer;padding:0;background:none}
+
+/* ── Abas portadas: Feriado+Mascote, Planos+Mascote, Copa, Templates ── */
+B6 – FERIADO + MASCOTE
+═══════════════════════════════════ */
+#bFM{background:#000;border:3px solid var(--red);border-radius:12px;overflow:hidden}
+#bFM .fm-hd{background:#0a0a0a;padding:16px 18px 10px;text-align:center}
+#bFM .fm-titulo{font-size:50px;color:#fff;line-height:1}
+#bFM .fm-marca{font-size:28px;color:var(--red)}
+#bFM .fm-foto{position:relative;line-height:0;flex:1}
+#bFM .fm-foto img{width:100%;height:100%;object-fit:cover;display:block}
+#bFM .fm-dates{
+  position:absolute;top:8%;left:0;right:0;text-align:center;
+  font-size:18px;color:var(--red);
+  text-shadow:-1px -1px 0 #000,1px -1px 0 #000,-1px 1px 0 #000,1px 1px 0 #000;
+}
+#bFM .fm-caixa{
+  position:absolute;bottom:5%;right:4%;
+  background:rgba(0,0,0,.82);border:2px solid var(--red);
+  border-radius:10px;padding:10px 14px;width:54%;text-align:center;
+}
+#bFM .fm-caixa-lbl{font-size:9px;color:rgba(255,255,255,.8);font-family:Arial;line-height:1.4}
+#bFM .fm-caixa-hr{font-size:18px;color:#fff}
+#bFM .fm-footer{background:rgba(0,0,0,.85);padding:10px 16px;text-align:center;font-size:11px;color:rgba(255,255,255,.8);font-family:Arial;flex-shrink:0}
+
+/* ═══════════════════════════════════
+   B7 – PLANOS + MASCOTE
+═══════════════════════════════════ */
+#bPM{background:#111;border:3px solid var(--red);border-radius:12px;overflow:hidden}
+#bPM .pm-hd{background:#111;padding:12px 16px;text-align:center;border-bottom:1px solid rgba(255,255,255,.07)}
+#bPM .pm-city{font-size:9px;letter-spacing:2px;color:rgba(255,255,255,.3);font-family:Arial}
+#bPM .pm-brand{font-size:14px;letter-spacing:3px;color:rgba(255,255,255,.65)}
+#bPM .pm-tt{font-size:26px;letter-spacing:1px;color:#fff}
+#bPM .pm-sbwrap{margin-top:3px}
+#bPM .pm-sb{background:#fff;display:inline-block;padding:2px 16px}
+#bPM .pm-sb span{font-size:18px;letter-spacing:2px;color:var(--red)}
+#bPM .pm-foto{background:var(--red);height:190px;display:flex;align-items:flex-end;justify-content:center;overflow:hidden}
+#bPM .pm-foto img{height:220px;object-fit:contain;filter:drop-shadow(0 4px 14px rgba(0,0,0,.6))}
+#bPM .pm-body{padding:12px 14px;flex:1;display:flex;flex-direction:column;justify-content:center}
+#bPM .pm-label{text-align:center;font-size:10px;letter-spacing:2px;color:rgba(255,255,255,.4);font-family:Arial;margin-bottom:10px}
+#bPM .pm-label small{font-size:8px;display:block;color:rgba(255,255,255,.25)}
+#bPM .pm-cards{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-bottom:9px}
+#bPM .pm-card{background:#1a1a1a;border:1px solid rgba(255,255,255,.08);border-radius:9px;padding:13px;text-align:center;position:relative}
+#bPM .pm-card.dst{border-color:var(--red)}
+#bPM .pm-mais{position:absolute;top:-9px;left:50%;transform:translateX(-50%);background:var(--red);color:#fff;font-size:8px;padding:2px 9px;border-radius:20px;white-space:nowrap;font-family:Arial}
+#bPM .pm-pn{font-size:13px;letter-spacing:2px;color:rgba(255,255,255,.65)}
+#bPM .pm-pc{font-size:9px;color:rgba(255,255,255,.35);font-family:Arial}
+#bPM .pm-pr{font-size:34px;color:#fff;line-height:1.05}
+#bPM .pm-cta{background:var(--red);padding:12px 16px;text-align:center;flex-shrink:0}
+#bPM .pm-ctat{font-size:14px;letter-spacing:2px}
+#bPM .pm-ctap{font-size:13px;font-family:Arial;font-weight:700;opacity:.9}
+#bPM .pm-ft{padding:7px 16px;display:flex;justify-content:center;gap:12px;font-size:9px;color:rgba(255,255,255,.3);font-family:Arial;background:#111}
+
+/* ═══════════════════════════════════
+   B8 – COPA CAMPEÃO
+═══════════════════════════════════ */
+#bCO{background:#000;border:3px solid var(--gold);border-radius:12px;overflow:hidden}
+#bCO .co-img{width:100%;height:100%;object-fit:cover;position:absolute;top:0;left:0;display:block}
+#bCO .co-layer{
+  position:relative;z-index:1;
+  display:flex;flex-direction:column;
+  padding:28px 22px 20px;
+  min-height:720px;
+}
+#bCO .co-sm{font-size:10px;letter-spacing:2px;font-family:Arial;font-weight:700;color:rgba(255,255,255,.85);text-shadow:0 1px 5px #000}
+#bCO .co-title{font-size:52px;color:#fff;line-height:.9;margin-top:4px;text-shadow:0 2px 14px #000}
+#bCO .co-sub{font-size:15px;font-family:Arial;margin-top:10px;color:rgba(255,255,255,.9);line-height:1.4;text-shadow:0 1px 7px #000}
+#bCO .co-space{flex:1}
+#bCO .co-btn{background:var(--gold);color:#000;font-size:14px;font-weight:900;font-family:'Arial Black',Arial;padding:12px 26px;border-radius:30px;display:inline-block;box-shadow:0 3px 12px rgba(0,0,0,.6)}
+#bCO .co-ph{font-size:11px;color:rgba(255,255,255,.7);font-family:Arial;margin-top:10px;text-align:center;text-shadow:0 1px 5px #000}
+
+/* ═══════════════════════════════════
+   GALERIA TEMPLATES
+═══════════════════════════════════ */
+.tpl-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.tpl-card{position:relative;border-radius:7px;overflow:hidden;cursor:pointer;border:2px solid transparent;transition:border-color .15s}
+.tpl-card:hover{border-color:var(--gold)}
+.tpl-card img{width:100%;display:block}
+.tpl-card .tpl-lbl{position:absolute;bottom:0;left:0;right:0;background:rgba(0,0,0,.8);font-size:9px;font-family:Arial;color:#fff;padding:4px 6px;text-align:center;line-height:1.3}
+.tpl-card.sel{border-color:var(--red)}
+.tpl-card.sel::after{content:'✓';position:absolute;top:5px;right:5px;background:var(--red);color:#fff;font-size:9px;font-family:Arial;font-weight:700;padding:2px 6px;border-radius:3px}
+.tpl-pw{display:flex;flex-direction:column;align-items:center;gap:12px;width:100%}
+.tpl-pw img{max-width:405px;width:100%;border-radius:10px;border:2px solid rgba(200,16,46,.4)}
+.tpl-dl{background:var(--gold);color:#000;border:none;font-size:15px;font-weight:900;font-family:Arial;padding:13px 0;border-radius:9px;width:100%;max-width:405px;cursor:pointer}
+.tpl-dl:hover{opacity:.85}
+.tpl-empty{color:var(--mut);font-size:12px;font-family:Arial;text-align:center;padding:40px 20px;border:1px dashed var(--bd);border-radius:10px;max-width:360px;line-height:1.7}
+/* Altura 9:16 das abas com mascote/Copa */
+#bFM,#bPM,#bCO{min-height:720px}
+
+/* ── Links de WhatsApp nos banners ── */
+.banner a.wa{color:inherit;text-decoration:none}
+.bH-foot a{color:var(--gold);font-weight:700}
+.bI-ci a{font-weight:700}
+
+/* ── RESPONSIVIDADE ── */
+@media (max-width:860px){
+  body{height:auto;overflow:visible}
+  .layout{display:flex;flex-direction:column;overflow:visible}
+  .sb{border-right:none;border-bottom:1px solid var(--bd);overflow-y:visible}
+  .pv{padding:12px}
+  .banner{width:100%;max-width:430px}
+  #bT{max-width:500px}
+}
+@media (max-width:480px){
+  .bA-hj{font-size:30px}
+  .bA-at{font-size:36px}
+  .bI-tt{font-size:34px}
+  .bF-tit{font-size:26px}
+  .bF-bx2{font-size:34px}
+  .fm-titulo{font-size:40px}
+  .co-title{font-size:42px}
+  .bP-pr{font-size:28px}
+  .bP-tt{font-size:22px}
+}
 </style>
 </head>
 <body>
@@ -186,17 +304,35 @@ input:focus,select:focus,textarea:focus{border-color:var(--red)}
 </header>
 
 <div class="tabs">
-  <button class="tab on"  onclick="aba('H',this)">📅 Horários</button>
-  <button class="tab"     onclick="aba('A',this)">🔥 Hoje Tem Aula</button>
-  <button class="tab"     onclick="aba('F',this)">📌 Feriado</button>
-  <button class="tab"     onclick="aba('P',this)">💳 Planos</button>
-  <button class="tab"     onclick="aba('I',this)">🏋️ Institucional</button>
+  <button class="tab on"  onclick="aba('H',this)">Horários</button>
+  <button class="tab"     onclick="aba('A',this)">Hoje Tem Aula</button>
+  <button class="tab"     onclick="aba('F',this)">Feriado</button>
+  <button class="tab"     onclick="aba('P',this)">Planos</button>
+  <button class="tab"     onclick="aba('I',this)">Institucional</button>
+  <button class="tab"     onclick="aba('FM',this)">Feriado + Mascote</button>
+  <button class="tab"     onclick="aba('PM',this)">Planos + Mascote</button>
+  <button class="tab"     onclick="aba('CO',this)">Copa</button>
+  <button class="tab"     onclick="aba('T',this)">Templates</button>
 </div>
 
 <div class="layout">
 
 <!-- ═══════════════ SIDEBAR ═══════════════ -->
 <div class="sb">
+
+  <!-- ── COR PRINCIPAL ── -->
+  <div class="blk" style="position:sticky;top:0;z-index:10">
+    <div class="sec">Cor principal dos banners</div>
+    <div class="color-row">
+      <div class="color-swatch on" style="background:#C8102E" onclick="setCor('#C8102E',this)" title="Vermelho"></div>
+      <div class="color-swatch"    style="background:#E8500A" onclick="setCor('#E8500A',this)" title="Laranja"></div>
+      <div class="color-swatch"    style="background:#1565C0" onclick="setCor('#1565C0',this)" title="Azul"></div>
+      <div class="color-swatch"    style="background:#2E7D32" onclick="setCor('#2E7D32',this)" title="Verde"></div>
+      <div class="color-swatch"    style="background:#6A1B9A" onclick="setCor('#6A1B9A',this)" title="Roxo"></div>
+      <div class="color-swatch"    style="background:#F5C01A" onclick="setCor('#F5C01A',this)" title="Dourado"></div>
+      <input type="color" class="color-custom" id="corCustom" value="#C8102E" oninput="setCor(this.value,null)" title="Cor personalizada">
+    </div>
+  </div>
 
   <!-- HORÁRIOS -->
   <div class="panel on" id="pH">
@@ -221,7 +357,7 @@ input:focus,select:focus,textarea:focus{border-color:var(--red)}
     <div class="blk">
       <div class="sec">Aulas cadastradas</div>
       <div id="listaA"><div class="enote">Nenhuma aula ainda.</div></div>
-      <button class="btn bg" onclick="limA()">🗑 Limpar tudo</button>
+      <button class="btn bg" onclick="limA()">Limpar tudo</button>
     </div>
   </div>
 
@@ -244,7 +380,7 @@ input:focus,select:focus,textarea:focus{border-color:var(--red)}
       <div class="sec">Rodapé</div>
       <label>WhatsApp</label><input id="a-wp" value="(24) 98143-3386" oninput="rA()">
       <label>Instagram</label><input id="a-ig" value="@evolutionfitness_tr" oninput="rA()">
-      <label>Endereço</label><input id="a-en" value="R. Dr. Walmir Pecanha, 50" oninput="rA()">
+      <label>Endereço</label><input id="a-en" value="R. Dr. Valmir Peçanha, 50" oninput="rA()">
     </div>
   </div>
 
@@ -258,7 +394,7 @@ input:focus,select:focus,textarea:focus{border-color:var(--red)}
       <label>Observação</label><input id="f-ob" value="Nos demais dias, horário normal." oninput="rF()">
       <label>WhatsApp</label><input id="f-wp" value="(24) 98143-3386" oninput="rF()">
       <label>Instagram</label><input id="f-ig" value="@evolutionfitness_tr" oninput="rF()">
-      <label>Endereço</label><input id="f-en" value="R. Dr. Walmir Pecanha, 89" oninput="rF()">
+      <label>Endereço</label><input id="f-en" value="R. Dr. Valmir Peçanha, 50" oninput="rF()">
     </div>
   </div>
 
@@ -291,7 +427,7 @@ input:focus,select:focus,textarea:focus{border-color:var(--red)}
       <label>Nota</label><input id="p-nt" value="Cobrança mensal automática — sem comprometer o limite do cartão" oninput="rP()">
       <label>WhatsApp</label><input id="p-wp" value="(24) 98143-3386" oninput="rP()">
       <label>Instagram</label><input id="p-ig" value="@evolutionfitness_tr" oninput="rP()">
-      <label>Endereço</label><input id="p-en" value="R. Dr. Walmir Peçanha, 50 — Sl. 206/208" oninput="rP()">
+      <label>Endereço</label><input id="p-en" value="R. Dr. Valmir Peçanha, 50 — Sl. 206/208" oninput="rP()">
     </div>
   </div>
 
@@ -318,8 +454,83 @@ O MELHOR</textarea>
       <label>Chamada</label><input id="i-cl" value="VENHA FAZER SUA AULA EXPERIMENTAL" oninput="rI()">
       <label>WhatsApp</label><input id="i-wp" value="(24) 98143-3386" oninput="rI()">
       <label>Instagram</label><input id="i-ig" value="@evolutionfitness_tr" oninput="rI()">
-      <label>Endereço</label><input id="i-en" value="R. Dr. Walmir Pecanha, 50 — Salas 206/208" oninput="rI()">
+      <label>Endereço</label><input id="i-en" value="R. Dr. Valmir Peçanha, 50 — Sl. 206/208" oninput="rI()">
     </div>
+  </div>
+
+  <!-- FERIADO + MASCOTE -->
+  <div class="panel" id="pFM">
+    <div class="blk">
+      <div class="sec">Feriado com Mascote</div>
+      <label>Título</label><input id="fm-ti" value="Feriado" oninput="rFM()">
+      <label>Nome da Academia</label><input id="fm-ac" value="Evolution Fitness" oninput="rFM()">
+      <label>Data(s)</label><input id="fm-dt" value="21/04/2026 e 23/04/2026" oninput="rFM()">
+      <label>Label da caixa</label><input id="fm-bl" value="Horário de funcionamento da academia:" oninput="rFM()">
+      <label>Horário especial</label><input id="fm-hr" value="08h às 14h" oninput="rFM()">
+      <label>Rodapé</label><input id="fm-ob" value="Nos demais dias, horário normal." oninput="rFM()">
+    </div>
+  </div>
+
+  <!-- PLANOS + MASCOTE -->
+  <div class="panel" id="pPM">
+    <div class="blk">
+      <div class="sec">Cabeçalho</div>
+      <label>Nome</label><input id="pm-nm" value="EVOLUTION FITNESS" oninput="rPM()">
+      <label>Cidade</label><input id="pm-ct" value="TRÊS RIOS — RJ" oninput="rPM()">
+      <label>Título</label><input id="pm-tt" value="EVOLUTION TOTAL" oninput="rPM()">
+      <label>Subtítulo</label><input id="pm-sb" value="ACESSO LIVRE" oninput="rPM()">
+    </div>
+    <div class="blk">
+      <div class="sec">Plano 1</div>
+      <label>Nome</label><input id="pm1n" value="SEMESTRAL" oninput="rPM()">
+      <label>Parcelas</label><input id="pm1c" value="6x de" oninput="rPM()">
+      <label>Valor</label><input id="pm1v" value="R$105" oninput="rPM()">
+    </div>
+    <div class="blk">
+      <div class="sec">Plano 2 (destaque)</div>
+      <label>Nome</label><input id="pm2n" value="ANUAL" oninput="rPM()">
+      <label>Parcelas</label><input id="pm2c" value="12x de" oninput="rPM()">
+      <label>Valor</label><input id="pm2v" value="R$100" oninput="rPM()">
+      <label>Tag destaque</label><input id="pm2g" value="MAIS VANTAJOSO" oninput="rPM()">
+    </div>
+    <div class="blk">
+      <div class="sec">Rodapé</div>
+      <label>WhatsApp</label><input id="pm-wp" value="(24) 98143-3386" oninput="rPM()">
+      <label>Instagram</label><input id="pm-ig" value="@evolutionfitness_tr" oninput="rPM()">
+      <label>Endereço</label><input id="pm-en" value="R. Dr. Valmir Peçanha, 50 — Sl. 206/208" oninput="rPM()">
+    </div>
+  </div>
+
+  <!-- COPA -->
+  <div class="panel" id="pCO">
+    <div class="blk">
+      <div class="sec">Copa – Treine como Campeão</div>
+      <label>Texto topo</label><input id="co-sm" value="CLIMA DE COPA NA EVOLUTION" oninput="rCO()">
+      <label>Título (uma linha por vez)</label>
+      <textarea id="co-tt" oninput="rCO()">TREINE
+COMO UM
+CAMPEÃO</textarea>
+      <label>Subtítulo</label><input id="co-su" value="Entre no ritmo da Copa e evolua seu treino" oninput="rCO()">
+      <label>Botão</label><input id="co-bt" value="Matricule-se agora" oninput="rCO()">
+      <label>Telefone</label><input id="co-ph" value="(24) 98143-3386" oninput="rCO()">
+    </div>
+  </div>
+
+  <!-- TEMPLATES -->
+  <div class="panel" id="pT">
+    <div class="blk">
+      <div class="sec">Banners Prontos</div>
+      <p style="font-size:10px;color:var(--mut);font-family:Arial;margin-bottom:10px;line-height:1.6">
+        Clique no banner → aparece ao lado → clique <strong style="color:var(--gold)">Baixar este banner</strong>
+      </p>
+      <div class="tpl-grid" id="tplGrid"></div>
+    </div>
+  </div>
+  <!-- DADOS SALVOS -->
+  <div class="blk">
+    <div class="sec">Dados salvos</div>
+    <div class="enote">Tudo que você digita é salvo automaticamente neste aparelho e volta quando você reabrir o editor.</div>
+    <button class="btn bg" onclick="limparSalvos()">Limpar dados salvos</button>
   </div>
 
 </div><!-- /sb -->
@@ -327,7 +538,7 @@ O MELHOR</textarea>
 <!-- ═══════════════ PREVIEW ═══════════════ -->
 <div class="pv">
   <div class="ptb">
-    <button class="dl" id="dlBtn" onclick="baixar()">⬇ Baixar PNG</button>
+    <button class="dl" id="dlBtn" onclick="baixar()">Baixar PNG</button>
   </div>
 
   <!-- BANNER HORÁRIOS -->
@@ -345,7 +556,7 @@ O MELHOR</textarea>
         <thead><tr><th>HOR.</th><th>SEG</th><th>TER</th><th>QUA</th><th>QUI</th><th>SEX</th><th>SAB</th></tr></thead>
         <tbody id="bHcorpo"><tr><td colspan="7" style="color:rgba(255,255,255,.2);padding:18px;text-align:center;font-size:10px;font-family:Arial">Adicione aulas no painel →</td></tr></tbody>
       </table>
-      <div class="bH-foot"><strong id="bHwp">(24) 98143-3386</strong> &nbsp;|&nbsp; <span id="bHig">@evolutionfitness_tr</span></div>
+      <div class="bH-foot"><a class="wa" id="bHwp" href="https://wa.me/5524981433386" target="_blank" rel="noopener">(24) 98143-3386</a> &nbsp;|&nbsp; <span id="bHig">@evolutionfitness_tr</span></div>
     </div>
   </div>
 
@@ -365,11 +576,11 @@ O MELHOR</textarea>
       <div class="bA-body" id="bAmod"></div>
       <div class="bA-cta">
         <div class="bA-ctat">NÃO PERCA — VENHA HOJE!</div>
-        <div class="bA-ctap" id="bAwp">(24) 98143-3386</div>
+        <a class="wa bA-ctap" id="bAwp" href="https://wa.me/5524981433386" target="_blank" rel="noopener">(24) 98143-3386</a>
       </div>
       <div class="bA-ft">
         <span id="bAig">@evolutionfitness_tr</span>
-        <span id="bAen">R. Dr. Walmir Pecanha, 50</span>
+        <span id="bAen">R. Dr. Valmir Peçanha, 50</span>
       </div>
     </div>
   </div>
@@ -381,7 +592,6 @@ O MELHOR</textarea>
       <div class="bF-nome" id="bFnm">EVOLUTION FITNESS</div>
     </div>
     <div class="bF-body">
-      <div class="bF-emoji">📅</div>
       <div class="bF-tit">FERIADO</div>
       <div class="bF-datas" id="bFdt">21/04/2026 e 23/04/2026</div>
       <div class="bF-div"></div>
@@ -393,11 +603,11 @@ O MELHOR</textarea>
     </div>
     <div class="bF-cta">
       <div style="font-size:11px;letter-spacing:2px;margin-bottom:3px">DÚVIDAS? FALE COM A GENTE</div>
-      <div style="font-size:15px;font-family:Arial,sans-serif;font-weight:700" id="bFwp">(24) 98143-3386</div>
+      <a class="wa" style="font-size:15px;font-family:Arial,sans-serif;font-weight:700" id="bFwp" href="https://wa.me/5524981433386" target="_blank" rel="noopener">(24) 98143-3386</a>
     </div>
     <div class="bF-ft">
       <span id="bFig">@evolutionfitness_tr</span>
-      <span id="bFen">R. Dr. Walmir Pecanha, 89</span>
+      <span id="bFen">R. Dr. Valmir Peçanha, 50</span>
     </div>
   </div>
 
@@ -430,11 +640,11 @@ O MELHOR</textarea>
     </div>
     <div class="bP-cta">
       <div style="font-size:14px;letter-spacing:2px">GARANTA O SEU AGORA!</div>
-      <div style="font-size:13px;font-family:Arial,sans-serif;font-weight:700;opacity:.9" id="bPwp">(24) 98143-3386</div>
+      <a class="wa" style="font-size:13px;font-family:Arial,sans-serif;font-weight:700;opacity:.9" id="bPwp" href="https://wa.me/5524981433386" target="_blank" rel="noopener">(24) 98143-3386</a>
     </div>
     <div class="bP-ft">
       <span id="bPig">@evolutionfitness_tr</span>
-      <span id="bPen">R. Dr. Walmir Peçanha, 50 — Sl. 206/208</span>
+      <span id="bPen">R. Dr. Valmir Peçanha, 50 — Sl. 206/208</span>
     </div>
   </div>
 
@@ -457,7 +667,7 @@ O MELHOR</textarea>
     </div>
     <div class="bI-cta">
       <div class="bI-cl" id="bIcl">VENHA FAZER SUA AULA EXPERIMENTAL</div>
-      <div class="bI-ci">WhatsApp: <strong id="bIwp">(24) 98143-3386</strong><br>Instagram: <span id="bIig">@evolutionfitness_tr</span><br><span id="bIen">R. Dr. Walmir Pecanha, 50 — Salas 206/208</span></div>
+      <div class="bI-ci">WhatsApp: <a class="wa" id="bIwp" href="https://wa.me/5524981433386" target="_blank" rel="noopener">(24) 98143-3386</a><br>Instagram: <span id="bIig">@evolutionfitness_tr</span><br><span id="bIen">R. Dr. Valmir Peçanha, 50 — Sl. 206/208</span></div>
     </div>
     <div class="bI-tgs">
       <span class="bI-tg">MUSCULAÇÃO</span>
@@ -467,12 +677,80 @@ O MELHOR</textarea>
     </div>
   </div>
 
+  <!-- B6 FERIADO + MASCOTE -->
+  <div class="banner" id="bFM">
+    <div class="fm-hd">
+      <div class="fm-titulo" id="bFMti">Feriado</div>
+      <div class="fm-marca"  id="bFMac">Evolution Fitness</div>
+    </div>
+    <div class="fm-foto">
+      <img src="assets/mascote-feriado.jpg" alt="">
+      <div class="fm-dates" id="bFMdt">21/04/2026 e 23/04/2026</div>
+      <div class="fm-caixa">
+        <div class="fm-caixa-lbl" id="bFMbl">Horário de funcionamento da academia:</div>
+        <div class="fm-caixa-hr"  id="bFMhr">08h às 14h</div>
+      </div>
+    </div>
+    <div class="fm-footer" id="bFMob">Nos demais dias, horário normal.</div>
+  </div>
+
+  <!-- B7 PLANOS + MASCOTE -->
+  <div class="banner" id="bPM">
+    <div class="pm-hd">
+      <div class="pm-city"  id="bPMct">TRÊS RIOS — RJ</div>
+      <div class="pm-brand" id="bPMnm">EVOLUTION FITNESS</div>
+      <div class="pm-tt"    id="bPMtt">EVOLUTION TOTAL</div>
+      <div class="pm-sbwrap"><div class="pm-sb"><span id="bPMsb">ACESSO LIVRE</span></div></div>
+    </div>
+    <div class="pm-foto"><img src="assets/mascote-planos.jpg" alt="mascote"></div>
+    <div class="pm-body">
+      <div class="pm-label">PLANO SEMESTRAL E ANUAL RECORRENTE<small>(Sem comprometer o limite do seu cartão)</small></div>
+      <div class="pm-cards">
+        <div class="pm-card">
+          <div class="pm-pn" id="bPM1n">SEMESTRAL</div>
+          <div class="pm-pc" id="bPM1c">6x de</div>
+          <div class="pm-pr" id="bPM1v">R$105</div>
+        </div>
+        <div class="pm-card dst">
+          <div class="pm-mais" id="bPM2g">MAIS VANTAJOSO</div>
+          <div class="pm-pn"   id="bPM2n">ANUAL</div>
+          <div class="pm-pc"   id="bPM2c">12x de</div>
+          <div class="pm-pr"   id="bPM2v">R$100</div>
+        </div>
+      </div>
+    </div>
+    <div class="pm-cta">
+      <div class="pm-ctat">GARANTA O SEU AGORA!</div>
+      <a class="wa pm-ctap" id="bPMwp" href="https://wa.me/5524981433386" target="_blank" rel="noopener">(24) 98143-3386</a>
+    </div>
+    <div class="pm-ft"><span id="bPMig">@evolutionfitness_tr</span><span id="bPMen">R. Dr. Valmir Peçanha, 50 — Sl. 206/208</span></div>
+  </div>
+
+  <!-- B8 COPA -->
+  <div class="banner" id="bCO">
+    <img class="co-img" src="assets/copa-fundo.jpg" alt="">
+    <div class="co-layer">
+      <div class="co-sm"    id="bCOsm">CLIMA DE COPA NA EVOLUTION</div>
+      <div class="co-title" id="bCOtt">TREINE<br>COMO UM<br>CAMPEÃO</div>
+      <div class="co-sub"   id="bCOsu">Entre no ritmo da Copa<br>e evolua seu treino</div>
+      <div class="co-space"></div>
+      <div class="co-btn"   id="bCObt">Matricule-se agora</div>
+      <a class="wa co-ph" id="bCOph" href="https://wa.me/5524981433386" target="_blank" rel="noopener">(24) 98143-3386</a>
+    </div>
+  </div>
+
+  <!-- TEMPLATES -->
+  <div class="banner" id="bT" style="background:transparent;border:none;width:100%;max-width:500px;min-height:auto">
+    <div id="tplPW"><div class="tpl-empty">Clique em um banner no painel esquerdo<br>para visualizar aqui e depois baixar.</div></div>
+  </div>
 </div><!-- /pv -->
 </div><!-- /layout -->
 
 <script>
 /* === ABA === */
 let abaId='H';
+let corAtual='#C8102E';
+let tplAtivo=null;
 function aba(id,el){
   abaId=id;
   document.querySelectorAll('.tab').forEach(t=>t.classList.remove('on'));
@@ -480,6 +758,7 @@ function aba(id,el){
   document.querySelectorAll('.banner').forEach(b=>b.classList.remove('on'));
   el.classList.add('on');
   document.getElementById('p'+id).classList.add('on');
+  salvar();
   document.getElementById('b'+id).classList.add('on');
 }
 
@@ -488,6 +767,44 @@ const D=['SEG','TER','QUA','QUI','SEX','SAB'];
 function g(id){return document.getElementById(id)}
 function sv(dst,src){const d=g(dst);const s=g(src);if(d&&s)d.textContent=s.value}
 function sh(dst,src){const d=g(dst);const s=g(src);if(d&&s)d.innerHTML=s.value.replace(/\n/g,'<br>')}
+function swp(dst,src){const d=g(dst),s=g(src);if(d&&s){d.textContent=s.value;const dig=s.value.replace(/\D/g,'');if(dig.length>=10){const num=(dig.length>11&&dig.startsWith('55'))?dig:'55'+dig;d.href='https://wa.me/'+num;}}}
+
+/* ── COR PRINCIPAL ── */
+function setCor(hex, el){
+  corAtual = hex;
+  document.documentElement.style.setProperty('--red', hex);
+  const cc=g('corCustom'); if(cc) cc.value=hex;
+  document.querySelectorAll('.color-swatch').forEach(s=>s.classList.remove('on'));
+  if(el) el.classList.add('on');
+  else document.querySelectorAll('.color-swatch').forEach(s=>{ if(s.style.background && s.style.background.toLowerCase()===hex.toLowerCase()) s.classList.add('on'); });
+  document.querySelectorAll('.bH-c,.bA-mb,.bA-cta,.bF-cta,.bP-cta,.pm-cta,.bI-cta,.bI-dv,.bP-mais,.pm-mais,.bP-sb,.pm-sb,.bF-hd,.bH-top,.bP-card.dst,.pm-card.dst').forEach(e=>{
+    if(e.style!==undefined) e.style.backgroundColor = hex;
+  });
+  salvar();
+}
+
+/* ── PERSISTÊNCIA (localStorage) ── */
+const LS_KEY='evolutionEditorV1';
+function salvar(){
+  try{
+    const campos={};
+    document.querySelectorAll('.sb input,.sb select,.sb textarea').forEach(el=>{ if(el.id) campos[el.id]=el.value; });
+    localStorage.setItem(LS_KEY, JSON.stringify({campos, H, M, cor:corAtual, aba:abaId}));
+  }catch(e){}
+}
+function restaurar(){
+  let d=null;
+  try{ d=JSON.parse(localStorage.getItem(LS_KEY)||'null'); }catch(e){}
+  if(!d) return null;
+  if(d.campos) Object.keys(d.campos).forEach(id=>{ const el=g(id); if(el) el.value=d.campos[id]; });
+  if(d.H) H=d.H;
+  if(Array.isArray(d.M) && d.M.length) M=d.M;
+  if(d.cor) setCor(d.cor,null);
+  return d;
+}
+function limparSalvos(){
+  if(confirm('Apagar tudo que foi digitado e voltar aos padrões?')){ try{localStorage.removeItem(LS_KEY);}catch(e){} location.reload(); }
+}
 
 /* === HORÁRIOS === */
 let H={};
@@ -496,10 +813,10 @@ function addA(){
   if(!h||!a){alert('Preencha horário e nome.');return;}
   if(!H[h])H[h]={};
   H[h][d]=a;g('hh').value='';g('ha').value='';
-  rListaH();rH();
+  rListaH();rH();salvar();
 }
-function remA(h,d){delete H[h][d];if(!Object.keys(H[h]).length)delete H[h];rListaH();rH();}
-function limA(){if(confirm('Limpar tudo?')){H={};rListaH();rH();}}
+function remA(h,d){delete H[h][d];if(!Object.keys(H[h]).length)delete H[h];rListaH();rH();salvar();}
+function limA(){if(confirm('Limpar tudo?')){H={};rListaH();rH();salvar();}}
 function rListaH(){
   const el=g('listaA'),hs=Object.keys(H).sort();
   if(!hs.length){el.innerHTML='<div class="enote">Nenhuma aula ainda.</div>';return;}
@@ -508,12 +825,12 @@ function rListaH(){
   )).join('');
 }
 function rH(){
-  sv('bHnm','h-nm');sv('bHct','h-ct');sv('bHwp','h-wp');sv('bHig','h-ig');
+  sv('bHnm','h-nm');sv('bHct','h-ct');swp('bHwp','h-wp');sv('bHig','h-ig');
   const hs=Object.keys(H).sort(),c=g('bHcorpo');
   if(!hs.length){c.innerHTML='<tr><td colspan="7" style="color:rgba(255,255,255,.2);padding:18px;text-align:center;font-size:10px;font-family:Arial">Adicione aulas no painel →</td></tr>';return;}
   c.innerHTML=hs.map(h=>{
     let r=`<tr><td>${h}</td>`;
-    D.forEach(d=>{r+=H[h]&&H[h][d]?`<td><span class="bH-c">${H[h][d]}</span></td>`:'<td></td>';});
+    D.forEach(d=>{r+=H[h]&&H[h][d]?`<td><span class="bH-c" style="background:${corAtual}">${H[h][d]}</span></td>`:'<td></td>';});
     return r+'</tr>';
   }).join('');
 }
@@ -527,61 +844,121 @@ let M=[
 function addM(){
   const n=g('mn').value.trim().toUpperCase(),b=g('mb').value.trim().toUpperCase(),d=g('md').value.trim();
   if(!n)return;
-  M.push({n,b:b||'AULA',d});g('mn').value='';g('mb').value='';g('md').value='';rA();
+  M.push({n,b:b||'AULA',d});g('mn').value='';g('mb').value='';g('md').value='';rA();salvar();
 }
-function remM(i){M.splice(i,1);rA();}
+function remM(i){M.splice(i,1);rA();salvar();}
 function rA(){
-  sv('bAnm','a-nm');sv('bAct','a-ct');sv('bAwp','a-wp');sv('bAig','a-ig');sv('bAen','a-en');
+  sv('bAnm','a-nm');sv('bAct','a-ct');swp('bAwp','a-wp');sv('bAig','a-ig');sv('bAen','a-en');
   g('listaMod').innerHTML=M.length
-    ?M.map((m,i)=>`<div class="irow"><div><span class="ibadge">${m.b}</span>${m.n}</div><button class="irm" onclick="remM(${i})">✕</button></div>`).join('')
+    ?M.map((m,i)=>`<div class="irow"><div><span class="ibadge" style="background:${corAtual}">${m.b}</span>${m.n}</div><button class="irm" onclick="remM(${i})">✕</button></div>`).join('')
     :'<div class="enote">Nenhuma modalidade.</div>';
   g('bAmod').innerHTML=M.map(m=>`
     <div class="bA-mi">
       <div style="flex:1">
-        <div><span class="bA-mn">${m.n}</span><span class="bA-mb">${m.b}</span></div>
+        <div><span class="bA-mn">${m.n}</span><span class="bA-mb" style="background:${corAtual}">${m.b}</span></div>
         <div class="bA-md">${m.d}</div>
       </div>
     </div>`).join('');
 }
 
 /* === FERIADO === */
-function rF(){sv('bFnm','f-nm');sv('bFdt','f-dt');sv('bFhr','f-hr');sv('bFob','f-ob');sv('bFwp','f-wp');sv('bFig','f-ig');sv('bFen','f-en');}
+function rF(){sv('bFnm','f-nm');sv('bFdt','f-dt');sv('bFhr','f-hr');sv('bFob','f-ob');swp('bFwp','f-wp');sv('bFig','f-ig');sv('bFen','f-en');}
 
 /* === PLANOS === */
 function rP(){
   sv('bPnm','p-nm');sv('bPct','p-ct');sv('bPtt','p-tt');sv('bPsb','p-sb');
   sv('bP1n','p1n');sv('bP1c','p1c');sv('bP1v','p1v');sv('bP1t','p1t');
   sv('bP2n','p2n');sv('bP2c','p2c');sv('bP2v','p2v');sv('bP2t','p2t');sv('bP2g','p2g');
-  sv('bPnt','p-nt');sv('bPwp','p-wp');sv('bPig','p-ig');sv('bPen','p-en');
+  sv('bPnt','p-nt');swp('bPwp','p-wp');sv('bPig','p-ig');sv('bPen','p-en');
 }
 
 /* === INSTITUCIONAL === */
 function rI(){
   sv('bInm','i-nm');sv('bIct','i-ct');sh('bItt','i-tt');sv('bIds','i-ds');sv('bIcl','i-cl');
-  sv('bIwp','i-wp');sv('bIig','i-ig');sv('bIen','i-en');
+  swp('bIwp','i-wp');sv('bIig','i-ig');sv('bIen','i-en');
   g('bIul').innerHTML=['ib1','ib2','ib3','ib4'].map(id=>{
     const t=g(id).value;return t?`<li>${t}</li>`:''}).join('');
+}
+
+/* ── FERIADO + MASCOTE ── */
+function rFM(){sv('bFMti','fm-ti');sv('bFMac','fm-ac');sv('bFMdt','fm-dt');sv('bFMbl','fm-bl');sv('bFMhr','fm-hr');sv('bFMob','fm-ob');}
+
+/* ── PLANOS + MASCOTE ── */
+function rPM(){
+  sv('bPMnm','pm-nm');sv('bPMct','pm-ct');sv('bPMtt','pm-tt');sv('bPMsb','pm-sb');
+  sv('bPM1n','pm1n');sv('bPM1c','pm1c');sv('bPM1v','pm1v');
+  sv('bPM2n','pm2n');sv('bPM2c','pm2c');sv('bPM2v','pm2v');sv('bPM2g','pm2g');
+  swp('bPMwp','pm-wp');sv('bPMig','pm-ig');sv('bPMen','pm-en');
+}
+
+/* ── COPA ── */
+function rCO(){sv('bCOsm','co-sm');sv('bCOsu','co-su');sv('bCObt','co-bt');swp('bCOph','co-ph');sh('bCOtt','co-tt');}
+
+/* ── TEMPLATES ── */
+const TEMPLATES=[
+  {label:"Horários – Vermelho com ícones",src:"assets/templates/tpl-horarios-vermelho.jpg"},
+  {label:"Horários – Fundo foto",src:"assets/templates/tpl-horarios-foto.jpg"},
+  {label:"Horários – Fundo escuro",src:"assets/templates/tpl-horarios-escuro.jpg"},
+  {label:"Horários – Fundo foto 2",src:"assets/templates/tpl-horarios-foto-2.jpg"},
+  {label:"Horários – Limpo",src:"assets/templates/tpl-horarios-limpo.jpg"},
+  {label:"Horários – Moderno",src:"assets/templates/tpl-horarios-moderno.jpg"},
+  {label:"Feriado – Mascote preta",src:"assets/templates/tpl-feriado-mascote.jpg"},
+  {label:"Copa – Mascote verde",src:"assets/templates/tpl-copa-mascote.jpg"},
+  {label:"Institucional – Seu Corpo Merece",src:"assets/templates/tpl-institucional.jpg"},
+  {label:"Planos – Acesso Livre",src:"assets/templates/tpl-planos.jpg"},
+  {label:"Copa – Treine como Campeão",src:"assets/templates/tpl-copa-campeao.jpg"}
+];
+function initTpl(){
+  g('tplGrid').innerHTML=TEMPLATES.map((t,i)=>`
+    <div class="tpl-card" id="tc${i}" onclick="selTpl(${i})">
+      <img src="${t.src}" loading="lazy" alt="${t.label}">
+      <div class="tpl-lbl">${t.label}</div>
+    </div>`).join('');
+}
+function selTpl(i){
+  tplAtivo=i;
+  document.querySelectorAll('.tpl-card').forEach(c=>c.classList.remove('sel'));
+  g('tc'+i).classList.add('sel');
+  const t=TEMPLATES[i];
+  g('tplPW').innerHTML=`<div class="tpl-pw"><img src="${t.src}" alt="${t.label}"><button class="tpl-dl" onclick="dlTpl()">Baixar este banner</button></div>`;
+}
+function dlTpl(){
+  if(tplAtivo===null)return;
+  const t=TEMPLATES[tplAtivo];
+  const a=document.createElement('a');
+  a.download=t.label.replace(/[^a-z0-9]/gi,'-').toLowerCase()+'.png';
+  a.href=t.src; a.click();
 }
 
 /* ===================================================
    DOWNLOAD — sem Google Fonts no banner = sem CORS
    =================================================== */
 async function baixar(){
+  if(abaId==='T'){dlTpl();return;}
   const btn=g('dlBtn');
-  btn.textContent='⏳ Gerando...';btn.disabled=true;
+  btn.textContent='Gerando...';btn.disabled=true;
 
   const el=g('b'+abaId);
-  const nomes={H:'evolution-horarios',A:'evolution-hoje-tem-aula',F:'evolution-feriado',P:'evolution-planos',I:'evolution-institucional'};
+  const nomes={H:'evolution-horarios',A:'evolution-hoje-tem-aula',F:'evolution-feriado',P:'evolution-planos',I:'evolution-institucional',FM:'evolution-feriado-mascote',PM:'evolution-planos-mascote',CO:'evolution-copa-campeao'};
+
+  // Força cor inline no AULA! antes de capturar
+  const aulaEl=el.querySelector('.bA-at');
+  if(aulaEl) aulaEl.style.color=corAtual;
 
   try{
     const canvas=await html2canvas(el,{
       scale:2,
-      useCORS:false,      // sem recursos externos nos banners
+      useCORS:false,      // sem recursos externos nos banners (imagens são do mesmo domínio)
       allowTaint:false,   // canvas limpo = toDataURL funciona
       backgroundColor:'#0D0D0D',
       logging:false,
       width:el.offsetWidth,
-      height:el.offsetHeight
+      height:el.offsetHeight,
+      onclone(doc){
+        const c=doc.querySelector('.bA-at');
+        if(c) c.style.color=corAtual;
+        doc.documentElement.style.setProperty('--red', corAtual);
+      }
     });
     const a=document.createElement('a');
     a.download=(nomes[abaId]||'banner')+'.png';
@@ -591,11 +968,19 @@ async function baixar(){
     alert('Erro: '+e.message);
   }
 
-  btn.textContent='⬇ Baixar PNG';btn.disabled=false;
+  btn.textContent='Baixar PNG';btn.disabled=false;
 }
 
 /* === INIT === */
-rH();rA();rF();rP();rI();
+const _salvos=restaurar();
+rH();rA();rF();rP();rI();rFM();rPM();rCO();initTpl();
+if(_salvos && _salvos.aba && _salvos.aba!=='H'){
+  const _tab=[...document.querySelectorAll('.tab')].find(t=>(t.getAttribute('onclick')||'').includes("'"+_salvos.aba+"'"));
+  if(_tab) aba(_salvos.aba,_tab);
+}
+document.addEventListener('input',()=>salvar());
+document.addEventListener('change',()=>salvar());
+if('serviceWorker' in navigator){window.addEventListener('load',()=>{navigator.serviceWorker.register('./service-worker.js').catch(()=>{});});}
 </script>
 </body>
 </html>
